@@ -5,6 +5,7 @@ import { CreatePost } from './components/CreatePost.jsx'
 import { PostFilter } from './components/PostFilter.jsx'
 import { PostSorting } from './components/PostSorting.jsx'
 import { getPosts } from './api/posts.js'
+import './App.css'
 
 export function Blog() {
   const [author, setAuthor] = useState('')
@@ -18,7 +19,7 @@ export function Blog() {
   const posts = postsQuery.data ?? []
 
   return (
-    <div style={{ padding: 8 }}>
+    <div>
       <CreatePost />
       <br />
       <hr />

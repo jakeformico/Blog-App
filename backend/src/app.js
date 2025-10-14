@@ -8,7 +8,9 @@ const app = express()
 app.use(cors())
 app.use(bodyParser.json())
 
+// Add routes here i.e. users, events
 postsRoutes(app)
+
 
 app.get('/', (req, res) => {
   res.send('Hello World from Express!')

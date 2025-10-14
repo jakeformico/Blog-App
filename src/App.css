@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* background-color: #fff; */
+  background-color: pink;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+.home-wrapper {
+  background-color: yellow;
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  height: 100%;
+  width: 100%;
+}
+
+.top-nav-wrapper {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 100%;
+  height: 12rem;
+  padding: 5px;
+  background-color: #dde7f1;
+
+  border-style: dotted;
+
+}
+
+.nav {
+  gap: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding-right: 2rem;
+}
+
+
+.side-nav-wrapper {
+  position: absolute;
+  width: 33%;
+  height: 100%;
+  right: 0rem;
+  padding: 1rem;
+
+  background-color: pink;
+  border-style: dotted;
+}
+
+.home-body {
+  background-color: yellow;
+  border-style: dashed;
+  position: absolute;
+  width: 67%;
+  top: 6rem; /* height of top nav */
+  left: 0rem;
+  padding: 1rem;
+  height: calc(100% - 6rem); /* full height minus height of top*/
+}
+

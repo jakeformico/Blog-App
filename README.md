@@ -1,6 +1,6 @@
-# Modern Full-Stack React Projects / Chapter 5
+# Basic Blog App Practice / Frontend
 
-_Deploying the Application with Docker and CI/CD_
+_xyz_
 
 ## Requirements
 
@@ -10,7 +10,7 @@ Please install the following, if you do not already have them installed:
 - Git v2.43.0
 - Visual Studio Code v1.84.2
 
-The versions listed above are the ones used in the book. While installing a newer version should not be an issue, please note that certain steps might work differently on a newer version. If you are having an issue with the code and steps provided in this book, please try using the mentioned versions.
+
 
 ## Preparing the backend
 

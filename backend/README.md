@@ -1,6 +1,7 @@
-# Modern Full-Stack React Projects / Chapter 5 / Backend
+# Basic Blog App Practice / Backend
 
-_Deploying the Application with Docker and CI/CD_
+_xyz_
+
 
 ## Requirements
 

@@ -2,10 +2,12 @@ import mongoose, { Schema } from 'mongoose'
 
 const userSchema = new Schema(
   {
-    fName: String,
-    lName: String,
+
     username: { type: String, required: true, unique: true },
     password: { type: String, required: true },
+    // email: String,
+    // fName: String,
+    // lName: String,
   },
   { timestamps: true },
 )
